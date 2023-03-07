@@ -32,5 +32,5 @@
 <ul>
   <li><a href="/">git commit 규칙</a></li>
   <li><a href="/">git flow branch 전략</a></li>
-  <li><a href="/">coding convention</a></li>
+  <li><a href="/">convention</a></li>
 </ul>
