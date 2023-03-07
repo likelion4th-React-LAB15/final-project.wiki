@@ -34,7 +34,7 @@
 </details>
 <h1>📚Ground Rule</h1>
 <ul>
-  <li><a href="/">Commit Convention</a></li>
   <li><a href="https://github.com/likelion4th-React-LAB15/final-project/wiki/git-flow-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5">git flow branch 전략</a></li>
+  <li><a href="/">Commit Convention</a></li>
   <li><a href="/">Code Convention</a></li>
 </ul>
