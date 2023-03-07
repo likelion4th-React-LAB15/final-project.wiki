@@ -41,3 +41,19 @@ QA(품질검사)를 하면서 보완점을 보완하고 버그를 픽스합니�
 정 후 태그를 생성하고 바로 수정 배포를 합니다.
 
 # Git Flow 진행
+![image](https://t1.daumcdn.net/cfile/tistory/99E9D24E5E69CCF224)
+
+1. Organization에서 repository를 개인 원격 저장소로 fork 한다.
+
+2. 개인 로컬저장소로 가져와 remote 설정을 해준다.
+ git remote add upstream `Organization 원격 저장소 주소`
+
+3. `develop branch` 에서 작업을 진행하되 기능 작업이 필요한 경우 `feature branch` 를 파서 작업 진행하고 merge 시 commit 기록 보존을 위해 `git merge --no-ff feature` 명령어를 이용하여 `develop branch` 로 merge 진행한다.
+
+4. `feature branch` 에서 작업이 끝나면 해당 브랜치를 삭제한다.
+
+5. 이후 개인 원격 저장소에 push 진행한 후, Organization 원격 저장소에서 Pull
+request 진행한다.
+
+6. 작업물 최신화를 위해 push가 끝나면 팀원들은 pull을 받아 작업을 진행하도
+록 권장한다.
