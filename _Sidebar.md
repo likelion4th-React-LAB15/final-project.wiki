@@ -6,7 +6,7 @@
   <summary>👣데일리 스크럼</summary>
   <ul>
     <li><a href="/">3월 6일 월요일</a></li>
-    <li><a href="/">3월 9일 목요일</a></li>
+    <li><a href="https://github.com/likelion4th-React-LAB15/final-project/wiki/3%EC%9B%94-9%EC%9D%BC-%EB%AA%A9%EC%9A%94%EC%9D%BC">3월 9일 목요일</a></li>
     <li><a href="/">3월 10일 금요일</a></li>
   </ul>
 </details>
