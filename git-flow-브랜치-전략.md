@@ -40,7 +40,7 @@ QA(품질검사)를 하면서 보완점을 보완하고 버그를 픽스합니�
 * 7️⃣ 배포를 했는데 미처 발견하지 못한 버그가 있을 경우 **hotfixes** 브랜치를 만들어 긴급 수
 정 후 태그를 생성하고 바로 수정 배포를 합니다.
 
-# Git Flow 진행
+# 2. Git Flow 진행
 ![image](https://t1.daumcdn.net/cfile/tistory/99E9D24E5E69CCF224)
 
 1. Organization에서 repository를 개인 원격 저장소로 fork 한다.
