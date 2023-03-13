@@ -8,7 +8,7 @@
 |![윤새한](https://avatars.githubusercontent.com/u/104200167?v=4)|<img src="https://avatars.githubusercontent.com/u/43366461?v=4" />|<img src="https://avatars.githubusercontent.com/u/108564335?v=4"/>|<img src="https://avatars.githubusercontent.com/u/119389695?v=4" />|<img src="https://avatars.githubusercontent.com/u/119390662?v=4" />|
 
 
-## 데일리 스크럼
+## 👣데일리 스크럼
 
 #### 3월
 |일|월|화|수|목|금|토|
@@ -20,13 +20,13 @@
 |26|27|28|29|30|31||
 
 
-## 주간 스프린트 회의
+## 🗒️주간 스프린트 회의
 
 |Week1|Week2|Week3|Week4|
 |---|---|---|---|
 |[3월6일 ~ 3월10일](https://github.com/likelion4th-React-LAB15/final-project/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-1%EC%A3%BC%EC%B0%A8)|[3월13일 ~ 3월17일](https://github.com/likelion4th-React-LAB15/final-project/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-2%EC%A3%BC%EC%B0%A8)|[3월20일 ~ 3월24일](https://github.com/likelion4th-React-LAB15/final-project/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-3%EC%A3%BC%EC%B0%A8)|[3월27일 ~ 3월28일](https://github.com/likelion4th-React-LAB15/final-project/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-4%EC%A3%BC%EC%B0%A8)|
 
-## 주간 스프린트 회고
+## 🎨주간 스프린트 회고
 
 |Week1|Week2|Week3|Week4|
 |---|---|---|---|
