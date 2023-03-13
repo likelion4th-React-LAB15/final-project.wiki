@@ -23,8 +23,8 @@
   <ul>
     <li><a href="https://github.com/likelion4th-React-LAB15/final-project/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-1%EC%A3%BC%EC%B0%A8">프로젝트 1주차</a></li>
     <li><a href="https://github.com/likelion4th-React-LAB15/final-project/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-2%EC%A3%BC%EC%B0%A8">프로젝트 2주차</a></li>
-    <li><a href="/">프로젝트 3주차</a></li>
-    <li><a href="/">프로젝트 4주차</a></li>
+    <li><a href="">프로젝트 3주차</a></li>
+    <li><a href="https://github.com/likelion4th-React-LAB15/final-project/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-4%EC%A3%BC%EC%B0%A8">프로젝트 4주차</a></li>
   </ul>
 </details>
 <details>
