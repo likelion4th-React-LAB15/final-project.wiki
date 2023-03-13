@@ -31,7 +31,7 @@
   <summary>🎨주간 스프린트 회고</summary>
   <ul>
     <li><a href="https://github.com/likelion4th-React-LAB15/final-project/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-1%EC%A3%BC%EC%B0%A8---%ED%9A%8C%EA%B3%A0">프로젝트 1주차</a></li>
-    <li><a href="/">프로젝트 2주차</a></li>
+    <li><a href="https://github.com/likelion4th-React-LAB15/final-project/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0">프로젝트 2주차</a></li>
     <li><a href="https://github.com/likelion4th-React-LAB15/final-project/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0">프로젝트 3주차</a></li>
     <li><a href="https://github.com/likelion4th-React-LAB15/final-project/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-4%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0">프로젝트 4주차</a></li>
   </ul>
