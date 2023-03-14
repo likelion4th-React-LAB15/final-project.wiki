@@ -14,7 +14,7 @@
     <li><a href="https://github.com/likelion4th-React-LAB15/final-project/wiki/3%EC%9B%94-12%EC%9D%BC-%EC%9D%BC%EC%9A%94%EC%9D%BC-%F0%9F%91%95">3월 12일 일요일</a></li>
     <li><a href="https://github.com/likelion4th-React-LAB15/final-project/wiki/3%EC%9B%94-13%EC%9D%BC-%EC%9B%94%EC%9A%94%EC%9D%BC-%F0%9F%91%96">3월 13일 월요일</a></li>
     <li><a href="https://github.com/likelion4th-React-LAB15/final-project/wiki/3%EC%9B%94-14%EC%9D%BC-%ED%99%94%EC%9A%94%EC%9D%BC-%F0%9F%A6%B5">3월 14일 화요일</a></li>
-    <li><a href="https://github.com/likelion4th-React-LAB15/final-project/wiki/%F0%9F%90%A3-3%EC%9B%94-15%EC%9D%BC-%EB%AA%A9%EC%9A%94%EC%9D%BC">3월 15일 수요일</a></li>
+    <li><a href="https://github.com/likelion4th-React-LAB15/final-project/wiki/3%EC%9B%94-15%EC%9D%BC-%EC%88%98%EC%9A%94%EC%9D%BC-%F0%9F%91%9F">3월 15일 수요일</a></li>
     <li><a href="/">3월 16일 목요일</a></li>
     <li><a href="/">3월 17일 금요일</a></li>
     <li><a href="/">3월 20일 월요일</a></li>
