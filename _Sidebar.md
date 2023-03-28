@@ -22,7 +22,7 @@
     <li><a href="https://github.com/likelion4th-React-LAB15/final-project/wiki/3%EC%9B%94-22%EC%9D%BC-%EC%88%98%EC%9A%94%EC%9D%BC-%F0%9F%90%93">3월 22일 수요일</a></li>
     <li><a href="https://github.com/likelion4th-React-LAB15/final-project/wiki/3%EC%9B%94-23%EC%9D%BC-%EB%AA%A9%EC%9A%94%EC%9D%BC-%F0%9F%A6%81">3월 23일 목요일</a></li>
     <li><a href="https://github.com/likelion4th-React-LAB15/final-project/wiki/3%EC%9B%94-24%EC%9D%BC-%EA%B8%88%EC%9A%94%EC%9D%BC-%F0%9F%90%AF">3월 24일 금요일</a></li>
-    <li><a href="/">3월 27일 월요일</a></li>
+    <li><a href="https://github.com/likelion4th-React-LAB15/final-project/wiki/3%EC%9B%94-27%EC%9D%BC-%EC%9B%94%EC%9A%94%EC%9D%BC-%F0%9F%90%B6">3월 27일 월요일</a></li>
     <li><a href="/">3월 28일 화요일</a></li>
   </ul>
 </details>
